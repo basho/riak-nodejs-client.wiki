@@ -18,7 +18,7 @@ What are you interested in?
 Thanks
 ------
 
-* Brian Roach
+* [Brian Roach](http://brianroach.info)
 * [Luke Bakken](http://bakken.io/)
 * [Bryce Kerley](http://blog.brycekerley.net/)
 * [Basho Technologies](http://basho.com/)
