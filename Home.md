@@ -11,7 +11,7 @@ What are you interested in?
 
 * [[Installation and Getting Started|Installation]]
 * [[Current Version and Downloads|Downloads]]
-* [API Reference](http://basho.github.io/riak-nodejs-client/)
+* [API Reference](http://basho.github.io/riak-nodejs-client/classes/Client.html)
 * [[Contributing to the Riak NodeJS Client|Contributing]]
 * [[Getting Help|Help]]
 
