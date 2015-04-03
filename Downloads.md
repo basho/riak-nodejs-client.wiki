@@ -9,8 +9,8 @@ Current Version
 * Install the Riak NodeJS Client [npm package][npm] directly into your project via NPM.
 * Download a release from GitHub. ([releases][])
 
-[master]: https://github.com/basho-labs/riak-nodejs-client/tree/master/ "Master branch"
-[wiki]: https://github.com/basho-labs/riak-nodejs-client/wiki/
+[master]: https://github.com/basho/riak-nodejs-client/tree/master/ "Master branch"
+[wiki]: https://github.com/basho/riak-nodejs-client/wiki/
 [npm]: https://www.npmjs.com/package/basho-riak-client "NPM Package"
-[releases]: https://github.com/basho-labs/riak-nodejs-client/releases/ "Releases on GitHub"
+[releases]: https://github.com/basho/riak-nodejs-client/releases/ "Releases on GitHub"
 
