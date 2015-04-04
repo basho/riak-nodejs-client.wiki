@@ -4,6 +4,8 @@
 
 This article will show you how you can include the Riak NodeJS Client in your project in preparation for communicating with your Riak cluster.
 
+*Note:* Please use the `--recursive` git option or run `git submodule update --init` after cloning as a couple submodules are used. Thanks!
+
 NPM
 -----
 
@@ -29,7 +31,22 @@ git clone git://github.com/basho/riak-nodejs-client.git
 
 This will pull down the source and update your working folder to the latest development code.
 
+Building From Source
+----------------------
+
+* Ensure NodeJS 0.12 or later is installed
+* Ensure the `npm` command is available.
+* Clone and build it:
+
+    ```
+    git clone --recursive git://github.com/basho/riak-nodejs-client.git`
+    cd riak-nodejs-client
+    make install-deps
+    make unit-test
+    ```
+
 [npm]: https://www.npmjs.com/package/basho-riak-client
 [download_release]: https://github.com/basho/riak-nodejs-client/releases/ "Riak NodeJS Client releases on GitHub"
 [git]: http://git-scm.org/ "Git"
+
 
