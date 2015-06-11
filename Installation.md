@@ -39,7 +39,7 @@ Building From Source
 * Clone and build it:
 
     ```
-    git clone --recursive git://github.com/basho/riak-nodejs-client.git`
+    git clone --recursive git://github.com/basho/riak-nodejs-client.git
     cd riak-nodejs-client
     make install-deps
     make unit-test
